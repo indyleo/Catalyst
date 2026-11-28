@@ -66,18 +66,10 @@ install_flatpak "${FLATPAKS[@]}"
 echo "Compiling apps..."
 echo "Cloning repositories..."
 git_clone https://github.com/indyleo/scripts.git ~/.local/scripts
-git_clone https://git.dayanhub.com/sagi/subsonic-tui.git ~/Github/subsonic-tui
 echo "Installing lua linter..."
 sudo luarocks install luacheck
 echo "Installing spotdl..."
 pipx install spotdl
-hash -r
-echo "Installing subsonic-tui..."
-builddir="$(pwd)"
-cd ~/Github/subsonic-tui
-make build
-make install
-cd "$builddir"
 hash -r
 echo "Installing repomix..."
 sudo npm install -g repomix
