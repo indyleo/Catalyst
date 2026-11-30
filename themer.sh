@@ -4,12 +4,6 @@ ORIGINAL_DIR=$(pwd)
 echo "Downloading Wallpapers..."
 git_clone https://github.com/indyleo/Wallpapers.git ~/Pictures/Wallpapers/
 
-echo "Gruvbox Kvantum Themes..."
-git_clone https://github.com/sachnr/gruvbox-kvantum-themes.git ~/Github/gruvbox-kvantum-themes
-cd ~/Github/gruvbox-kvantum-themes
-sudo mv -v Gruvbox* /usr/share/Kvantum/
-cd "$ORIGINAL_DIR"
-
 echo "Tell GTK4 / Libadwaita apps to prefer dark mode..."
 gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
 
