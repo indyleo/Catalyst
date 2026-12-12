@@ -9,8 +9,4 @@ sudo ufw allow 53317/udp
 sudo ufw default deny incoming
 sudo ufw default allow outgoing
 
-sudo cp -v sunshine /etc/ufw/applications.d/sunshine
-sudo ufw app update Sunshine
-sudo ufw allow Sunshine
-
 sudo ufw enable
