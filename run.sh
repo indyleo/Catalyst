@@ -102,6 +102,10 @@ if ! systemctl --user is-enabled wivrn.service &> /dev/null; then
 fi
 echo "Setting up groups..."
 sudo usermod -aG libvirt "$USER"
+echo "Installing the v4l2loopback dkms..."
+sudo dkms install v4l2loopback/"$(modinfo v4l2loopback | grep "^version" | awk '{print $2}')"
+echo "Loading the v4l2loopback module..."
+sudo modprobe v4l2loopback video_nr=10,11 card_label="QS-Main,QS-Overlay" exclusive_caps=1,1
 echo "Setting up udev rules..."
 check_source ./udev.sh
 echo "Setting up Touchpad..."
