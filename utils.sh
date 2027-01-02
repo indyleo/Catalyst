@@ -56,7 +56,7 @@ function create_directories() {
     mkdir -pv ~/Github ~/Img ~/Virt ~/Projects ~/Applications \
         ~/Pictures/Screenshots ~/Scripts ~/.local/bin ~/Desktop \
         ~/Documents ~/Documents/Markdown/Notes ~/Downloads ~/Music \
-        ~/Pictures ~/Public ~/Videos/OBS  ~/.config/autostart ~/.cache \
+        ~/Pictures ~/Public ~/Videos ~/.config/autostart ~/.cache \
         ~/Archives ~/Code ~/Diffs ~/Bin ~/.local/share/fonts ~/.config \
         ~/.local/share/themes ~/.local/share/icons
     touch ~/.cache/history-zsh
